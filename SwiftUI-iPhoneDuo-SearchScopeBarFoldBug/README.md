@@ -1,5 +1,7 @@
 # Search scopes after folding or unfolding an iPhone Duo
 
+Reported to Apple as **FB26085222**.
+
 The app uses a two-column SwiftUI `NavigationSplitView`. Its detail list uses `.searchable` with `.automatic` placement and `.searchScopes` with `.onTextEntry` activation.
 
 ## Steps to reproduce
